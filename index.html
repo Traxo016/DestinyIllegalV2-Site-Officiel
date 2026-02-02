@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>DestinyV2 – Illégal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0b0714;
+  --bg2:#130c25;
+  --card:#1a1333;
+  --violet:#9b59ff;
+  --rose:#c77dff;
+  --text:#f4efff;
+  --muted:#b8acd8;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:Montserrat, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(10,5,25,.92);
+  backdrop-filter:blur(10px);
+  padding:16px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:1000;
+}
+nav .logo{
+  font-weight:800;
+  color:var(--rose);
+  letter-spacing:1px;
+}
+nav a{
+  color:var(--text);
+  text-decoration:none;
+  margin-left:18px;
+  font-weight:600;
+}
+nav a:hover{color:var(--rose);}
+
+/* HERO */
+header{
+  height:100vh;
+  background:
+    linear-gradient(rgba(5,0,20,.75),rgba(5,0,20,.9)),
+    url("https://picsum.photos/1920/1080?blur=3") center/cover;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:0 20px;
+}
+header h1{
+  font-size:3.2em;
+  color:var(--rose);
+}
+header p{
+  max-width:900px;
+  margin:25px auto 0;
+  font-size:1.1em;
+  color:var(--muted);
+}
+
+/* SECTIONS */
+section{
+  max-width:1200px;
+  margin:120px auto;
+  padding:0 30px;
+}
+.section-title{
+  font-size:2.2em;
+  color:var(--rose);
+  margin-bottom:25px;
+}
+
+/* CARDS */
+.card{
+  background:linear-gradient(145deg,var(--card),var(--bg2));
+  border-radius:22px;
+  padding:40px;
+  margin-bottom:40px;
+  box-shadow:0 25px 60px rgba(0,0,0,.6);
+  animation:fadeUp .9s ease both;
+}
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(40px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+h3{
+  color:var(--violet);
+  margin:30px 0 10px;
+}
+p, li{
+  line-height:1.8;
+  color:var(--muted);
+}
+ul{padding-left:20px;}
+
+/* ACCORDION */
+.accordion-item{
+  border-bottom:1px solid rgba(255,255,255,.08);
+  padding:18px 0;
+}
+.accordion-title{
+  font-weight:700;
+  cursor:pointer;
+  color:var(--rose);
+}
+.accordion-content{
+  max-height:0;
+  overflow:hidden;
+  transition:.4s ease;
+}
+.accordion-item:hover .accordion-content{
+  max-height:400px;
+  margin-top:12px;
+}
+
+/* QUOTAS */
+.quota-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+.quota{
+  background:#221a3f;
+  border-radius:18px;
+  padding:25px;
+  text-align:center;
+}
+.quota span{
+  font-size:2em;
+}
+
+/* GALLERY */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+.gallery-box{
+  height:200px;
+  border-radius:18px;
+  background:#1f1736;
+  border:2px dashed var(--violet);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:var(--muted);
+  transition:.3s;
+}
+.gallery-box:hover{
+  background:#2a1f4f;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:50px 20px;
+  color:#a79ad0;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">DestinyV2 Illégal</div>
+  <div>
+    <a href="#accueil">Accueil</a>
+    <a href="#vision">Vision</a>
+    <a href="#reglement">Règlement</a>
+    <a href="#quotas">Quotas</a>
+    <a href="#galerie">Galerie</a>
+  </div>
+</nav>
+
+<header id="accueil">
+  <div>
+    <h1>DestinyV2 — Illégal</h1>
+    <p>
+      Bienvenue sur le site officiel dédié à la partie illégale de Destiny V2.
+      Cette plateforme centralise l’ensemble des informations liées à l’illégal
+      et sert de support structuré pour l’organisation, le suivi et la vision globale.
+    </p>
+  </div>
+</header>
+
+<section id="vision">
+  <h2 class="section-title">Vision & mentalité de l’illégal</h2>
+  <div class="card">
+    <h3>Notre vision</h3>
+    <p>
+      L’illégal n’est pas un terrain de chaos permanent ni une suite d’actions sans fond.
+      Il s’agit de construire un environnement crédible, structuré et évolutif.
+    </p>
+
+    <h3>Mentalité attendue</h3>
+    <p>
+      La cohérence RP, la préparation et la logique priment.
+      Les comportements visant uniquement la facilité ou le gain rapide
+      ne correspondent pas à la vision recherchée.
+    </p>
+
+    <h3>Qualité avant quantité</h3>
+    <p>
+      Une organisation reconnue est celle qui agit intelligemment,
+      construit sur la durée et laisse une trace RP cohérente.
+    </p>
+  </div>
+</section>
+
+<section id="reglement">
+  <h2 class="section-title">Règlement illégal</h2>
+  <div class="card">
+
+    <div class="accordion-item">
+      <div class="accordion-title">Principes essentiels</div>
+      <div class="accordion-content">
+        <ul>
+          <li>Fair RP obligatoire</li>
+          <li>No Fear, Meta, PowerGaming, Free Kill interdits</li>
+          <li>Casser ou forcer une scène RP interdit</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-title">Argent & vols</div>
+      <div class="accordion-content">
+        <ul>
+          <li>SAC obligatoire à partir de 5000$</li>
+          <li>0 → 1M$ : 50% maximum</li>
+          <li>+1M$ : 20% maximum</li>
+          <li>Vol d’armes sur Speedy interdit</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-title">Braquages & prises d’otages</div>
+      <div class="accordion-content">
+        <ul>
+          <li>Négociation obligatoire</li>
+          <li>Otage actif uniquement</li>
+          <li>Exécution sans raison RP interdite</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="quotas">
+  <h2 class="section-title">Quota hebdomadaire</h2>
+  <div class="quota-grid">
+    <div class="quota">
+      <span>💰</span>
+      <p>500 000$ d’argent sale à remettre</p>
+    </div>
+    <div class="quota">
+      <span>👤</span>
+      <p>Démission RP en début de semaine</p>
+    </div>
+    <div class="quota">
+      <span>🔥</span>
+      <p>Actions illégales majeures obligatoires</p>
+    </div>
+  </div>
+</section>
+
+<section id="galerie">
+  <h2 class="section-title">Galerie</h2>
+  <div class="gallery">
+    <div class="gallery-box">Image à venir</div>
+    <div class="gallery-box">Image à venir</div>
+    <div class="gallery-box">Image à venir</div>
+    <div class="gallery-box">Image à venir</div>
+  </div>
+</section>
+
+<footer>
+  DestinyV2 – Illégal • Structure officielle RP
+</footer>
+
+</body>
+</html>
